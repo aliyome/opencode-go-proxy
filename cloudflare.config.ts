@@ -14,7 +14,7 @@ export default defineConfig({
 			enabled: true,
 		},
 		env: {
-			UPSTREAM_URL: bindings.text("https://opencode.ai/zen/go"),
+			UPSTREAM_URL: bindings.text("https://opencode.ai/inference/go/openai"),
 		},
 	},
 });
