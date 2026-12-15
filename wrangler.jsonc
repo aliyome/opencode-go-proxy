@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "opencode-go-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-01-01",
+  "vars": {
+    "UPSTREAM_URL": "https://opencode.ai/zen/go"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

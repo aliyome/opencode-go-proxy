@@ -1,0 +1,3 @@
+# Optional shared secret for local dev (`wrangler dev`).
+# If set, requests must include the `x-proxy-secret` header matching this value.
+# PROXY_SECRET=replace-with-a-random-secret
