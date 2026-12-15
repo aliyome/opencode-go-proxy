@@ -1,6 +1,6 @@
 # opencode-go-proxy
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=<YOUR_GIT_REPO_URL>)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/aliyome/opencode-go-proxy)
 
 `x-opencode-session` ヘッダーをネイティブ送信しないクライアント（無改造の [`cloudflare-os`](https://github.com/cloudflare/cloudflare-os) など）から **OpenCode Go** を利用するための、軽量な Cloudflare Worker プロキシです。
 
