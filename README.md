@@ -65,7 +65,7 @@ Worker 側で `x-proxy-secret` を検証し、上流（OpenCode Go）へ転送�
 
 | 変数名 | デフォルト値 | 説明 |
 | --- | --- | --- |
-| `UPSTREAM_URL` | `https://opencode.ai/zen/go` | 転送先の OpenCode Go ベース URL（`wrangler.jsonc` で変更可能） |
+| `UPSTREAM_URL` | `https://opencode.ai/inference/go/openai` | 転送先の OpenCode Go ベース URL（`wrangler.jsonc` で変更可能） |
 | `PROXY_SECRET` | *(未設定)* | 設定時のみ `x-proxy-secret` ヘッダーと照合して認証する Worker Secret |
 
 ## ライセンス
